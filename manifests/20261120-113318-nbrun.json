@@ -1,0 +1,72 @@
+{
+  "created_at": "2026-11-20T11:33:18+08:00",
+  "python": "3.12.8",
+  "interpreter": "F:\\wbb_project\\github_lib\\hello_agents\\.venv\\Scripts\\python.exe",
+  "mode": "in-process",
+  "kernel": null,
+  "results": [
+    {
+      "notebook": "notebooks\\langchain\\ch00-setup-and-map.ipynb",
+      "status": "OK",
+      "cells": 20,
+      "mode": "inprocess",
+      "duration_s": 30.9
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch01-invoke-anatomy.ipynb",
+      "status": "OK",
+      "cells": 21,
+      "mode": "inprocess",
+      "duration_s": 91.2
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch02-messages.ipynb",
+      "status": "OK",
+      "cells": 17,
+      "mode": "inprocess",
+      "duration_s": 74.8
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch03-models.ipynb",
+      "status": "OK",
+      "cells": 17,
+      "mode": "inprocess",
+      "duration_s": 522.2
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch04-tools.ipynb",
+      "status": "OK",
+      "cells": 19,
+      "mode": "inprocess",
+      "duration_s": 82.5
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch05-state-and-reducer.ipynb",
+      "status": "OK",
+      "cells": 17,
+      "mode": "inprocess",
+      "duration_s": 48.7
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch06-persistence.ipynb",
+      "status": "OK",
+      "cells": 17,
+      "mode": "inprocess",
+      "duration_s": 93.2
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch07-structured-output.ipynb",
+      "status": "OK",
+      "cells": 15,
+      "mode": "inprocess",
+      "duration_s": 82.7
+    },
+    {
+      "notebook": "notebooks\\langchain\\ch08-middleware.ipynb",
+      "status": "OK",
+      "cells": 17,
+      "mode": "inprocess",
+      "duration_s": 61.4
+    }
+  ]
+}

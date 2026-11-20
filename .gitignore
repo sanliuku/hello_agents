@@ -30,3 +30,8 @@ output/
 # ---- IDE / 编辑器 ----
 .idea/
 *.swp
+
+# ---- 本次 ipynb 教程的本地临时产物 ----
+.tmp/
+.jupyter/
+.dsh-acl-repair/
